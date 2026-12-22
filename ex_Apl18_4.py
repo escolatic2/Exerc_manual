@@ -19,7 +19,7 @@ def figura2():
         turtle.forward(2)
         turtle.left(1)
         conta += 1
-        turtle.speed(3)
+        turtle.speed(10)
 
 
 def figura3():
