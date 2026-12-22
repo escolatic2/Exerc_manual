@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# VS Code (manter settings.json se quiseres partilhar o interpretador)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Sistema (Windows / Linux / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
